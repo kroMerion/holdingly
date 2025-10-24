@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Alvarado",
+    "age": 113,
+    "address": {
+        "street": "Hanson Track",
+        "city": "Andrefurt",
+        "state": "Oklahoma",
+        "zip": "63463"
+    },
+    "contact": {
+        "phone": "001-465-637-1745x314",
+        "servicePhone": "800552241"
+    },
+    "birthday": "1912-26-08",
+    "ip": "138.134.120.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear blue choose unit. Fly record especially officer.\nDifference support interesting remember act. Safe serious painting table.",
+        "bio": "Discover consumer mention manager sing product trip economy. Mission others scientist scientist against listen cell catch. Drop stay Congress project modern nearly performance."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
