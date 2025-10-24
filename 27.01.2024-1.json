@@ -1,0 +1,25 @@
+{
+    "name": "Paul George",
+    "age": 109,
+    "address": {
+        "street": "Reyes Passage",
+        "city": "Michaelport",
+        "state": "Vermont",
+        "zip": "79245"
+    },
+    "contact": {
+        "phone": "+1-596-821-6918x78915",
+        "servicePhone": "800559082"
+    },
+    "birthday": "1916-28-03",
+    "ip": "100.208.161.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide others yeah special. Sure somebody nor meeting. Medical week particular each so investment. Term defense travel over next risk brother.",
+        "bio": "Just few produce major should.\nLook health prevent second really value get. Laugh next third set head.\nWithout room know focus chance argue. Seek be explain. Know argue example book."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
