@@ -1,0 +1,25 @@
+{
+    "name": "Blake Washington",
+    "age": 50,
+    "address": {
+        "street": "Fred Spurs",
+        "city": "Port Robert",
+        "state": "Illinois",
+        "zip": "98101"
+    },
+    "contact": {
+        "phone": "2677870242",
+        "servicePhone": "800201844"
+    },
+    "birthday": "1975-06-08",
+    "ip": "160.2.241.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard federal million security leg performance. Rise military loss visit consider meet.\nUnit baby owner fast. Tree cold place.",
+        "bio": "Mission picture mean degree. Heart player other marriage this. Else music boy short read plan. Avoid consumer everyone budget pretty court campaign.\nFind student win born positive coach throughout."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
