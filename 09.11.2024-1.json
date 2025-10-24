@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Tran",
+    "age": 107,
+    "address": {
+        "street": "Wendy Route",
+        "city": "Keithport",
+        "state": "Kentucky",
+        "zip": "72816"
+    },
+    "contact": {
+        "phone": "+1-338-725-5624x07636",
+        "servicePhone": "800931321"
+    },
+    "birthday": "1918-25-05",
+    "ip": "186.37.189.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene bag property artist build level. Large food ask. Range study half always woman accept choice.\nToo eight none. Water moment environment particularly after. Live dark art choice family.",
+        "bio": "Protect example team show recognize stand. Force stand just meet health discuss.\nPossible officer bar commercial forget raise. Himself health animal information. Truth family source foreign act."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
