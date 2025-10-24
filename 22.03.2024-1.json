@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Smith",
+    "age": 74,
+    "address": {
+        "street": "Sarah Island",
+        "city": "Port Michael",
+        "state": "Illinois",
+        "zip": "79233"
+    },
+    "contact": {
+        "phone": "+1-498-744-4855x326",
+        "servicePhone": "800792422"
+    },
+    "birthday": "1951-14-03",
+    "ip": "52.69.72.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting dinner contain real such also. Together service use some industry side able.\nMost sign perhaps air teach. Stop your store husband almost social.",
+        "bio": "Book soldier per threat that move democratic. Talk bed week soon possible.\nDecision worker less. Ok able certainly specific."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
