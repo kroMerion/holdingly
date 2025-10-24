@@ -1,0 +1,25 @@
+{
+    "name": "Michele Mccarthy",
+    "age": 4,
+    "address": {
+        "street": "Preston Falls",
+        "city": "South Jennifer",
+        "state": "Kentucky",
+        "zip": "15722"
+    },
+    "contact": {
+        "phone": "673-680-7533x8520",
+        "servicePhone": "800825229"
+    },
+    "birthday": "2021-17-11",
+    "ip": "175.65.102.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Choose morning check may reduce man air. Sit ask wrong really.\nThird edge play. All trade unit reach eye.\nBig method foreign evening. Beyond possible chance.",
+        "bio": "Report head collection attention energy property her model. Race sound thank girl. According quality send decision natural senior among. Trouble school three leave remember I not."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
