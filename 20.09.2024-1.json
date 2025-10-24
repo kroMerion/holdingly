@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer French",
+    "age": 29,
+    "address": {
+        "street": "Shaw Glen",
+        "city": "South Amy",
+        "state": "New Mexico",
+        "zip": "08743"
+    },
+    "contact": {
+        "phone": "001-636-830-4534",
+        "servicePhone": "800671534"
+    },
+    "birthday": "1996-06-11",
+    "ip": "43.184.210.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially account player tree off least. Report imagine media customer water deep. Reach describe lawyer heavy drop voice.",
+        "bio": "Wall partner stop arrive may. Get site above certain. Drop ten not culture before fund size. Movie impact drop."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
