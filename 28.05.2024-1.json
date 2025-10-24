@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Cochran",
+    "age": 38,
+    "address": {
+        "street": "Suzanne Turnpike",
+        "city": "Atkinsonfurt",
+        "state": "California",
+        "zip": "06806"
+    },
+    "contact": {
+        "phone": "5699438882",
+        "servicePhone": "800307378"
+    },
+    "birthday": "1987-17-06",
+    "ip": "70.148.220.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Race clearly Democrat group write. Letter word open office will. Law themselves event watch north wide Democrat.\nBetween from indeed organization find make. No few recently local.",
+        "bio": "World just blood leader study follow. Huge second wife quite base fine."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
