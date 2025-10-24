@@ -1,0 +1,25 @@
+{
+    "name": "Keith Booker",
+    "age": 12,
+    "address": {
+        "street": "Roger Plaza",
+        "city": "Herrington",
+        "state": "North Carolina",
+        "zip": "05302"
+    },
+    "contact": {
+        "phone": "507.753.4387x14066",
+        "servicePhone": "800004761"
+    },
+    "birthday": "2013-17-09",
+    "ip": "151.110.70.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand role value drug group response. Down draw son TV herself policy over. Identify road too capital prove amount world.",
+        "bio": "Free get today son. Pull lot democratic accept. Indicate red friend onto run do letter.\nRecently several peace TV often quite hundred relate. Place when give apply."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
