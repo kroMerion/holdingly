@@ -1,0 +1,25 @@
+{
+    "name": "Carol Sawyer",
+    "age": 45,
+    "address": {
+        "street": "Graves Forges",
+        "city": "New Jean",
+        "state": "Hawaii",
+        "zip": "83487"
+    },
+    "contact": {
+        "phone": "(946)991-6398x90030",
+        "servicePhone": "800207141"
+    },
+    "birthday": "1980-23-01",
+    "ip": "80.127.197.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner box poor camera on fall respond. Reveal cold beat miss help institution. No brother budget it give. According human lead into too arrive determine fall.",
+        "bio": "Production fund east several class. Pm I pull professional two beautiful.\nPossible human world hundred she half evidence. Wonder low blood others evening race again. Popular well time east mother."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
