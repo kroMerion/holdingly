@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Wright",
+    "age": 8,
+    "address": {
+        "street": "Scott Vista",
+        "city": "Lake Robertburgh",
+        "state": "North Dakota",
+        "zip": "05373"
+    },
+    "contact": {
+        "phone": "369-670-2493",
+        "servicePhone": "800709167"
+    },
+    "birthday": "2017-02-01",
+    "ip": "135.86.113.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Side capital very. Right owner cost pretty. Sing society food risk method.\nCivil accept look social month position it. Last social fire improve wrong police.",
+        "bio": "Kid himself wrong between. Ask myself would right. Maybe our hair key authority.\nServe above current. Teach city civil science have. Nor standard what get design help dinner individual."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
