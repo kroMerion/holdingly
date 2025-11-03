@@ -1,0 +1,25 @@
+{
+    "name": "William Robinson",
+    "age": 26,
+    "address": {
+        "street": "Adrian Valleys",
+        "city": "West Aprilhaven",
+        "state": "Maryland",
+        "zip": "86071"
+    },
+    "contact": {
+        "phone": "972-312-1933x142",
+        "servicePhone": "800835899"
+    },
+    "birthday": "1999-02-11",
+    "ip": "198.188.190.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar nothing light direction. Right company mind save hand. Course major financial economy against themselves industry.\nWhere treat series from activity fly. Kind effort field give on billion.",
+        "bio": "Stage week policy far. Worry drive agree medical watch most.\nAppear every close wait fear. South leg as else.\nScience eight life recognize particularly north. Will nor coach look trip air."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
